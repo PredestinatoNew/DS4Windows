@@ -29,7 +29,7 @@ namespace DS4WinWPF.Translations {
         private static global::System.Globalization.CultureInfo resourceCulture;
         
         [global::System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1811:AvoidUncalledPrivateCode")]
-        internal Strings() {
+        public Strings() {
         }
         
         /// <summary>
@@ -826,9 +826,7 @@ namespace DS4WinWPF.Translations {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Some games implement a block that causes DS4 input to be ignored if a game detects either DS4Windows.exe or InputMapper.exe running at the time. A workaround to the block is to rename DS4Windows.exe so the check in the game fails. Specifying a custom exe name here allows DS4Updater to automatically update a custom copy of DS4Windows to the desired file name. Make sure to omit the extension.
-        ///
-        ///Example: whyme_DS4Windows.
+        ///   Looks up a localized string similar to Some games implement a block that causes DS4 input to be ignored if a game detects either DS4Windows.exe or InputMapper.exe running at the time. A workaround to the block is to rename DS4Windows.exe so the check in the game fails. Specifying a custom exe name here allows DS4Updater to automatically update a custom copy of DS4Windows to the desired file name. Make sure to omit the extension.  Example: whyme_DS4Windows.
         /// </summary>
         public static string CustomExeNameInfo {
             get {
@@ -1035,11 +1033,7 @@ namespace DS4WinWPF.Translations {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Recommended to be left DISABLED.
-        ///
-        ///- Disabled: rumble will be rescaled natively by the controller accordingly to the defined power level (better quality)
-        ///
-        ///- Enabled: both DS4Windows generic rumble rescale and DualSense&apos;s native control will be active.
+        ///   Looks up a localized string similar to Recommended to be left DISABLED.  - Disabled: rumble will be rescaled natively by the controller accordingly to the defined power level (better quality)  - Enabled: both DS4Windows generic rumble rescale and DualSense&apos;s native control will be active.
         /// </summary>
         public static string DualSRumbleForceGenericRescale_Tip {
             get {
@@ -1093,16 +1087,7 @@ namespace DS4WinWPF.Translations {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Accurate Mode (recommended):
-        ///- Better replicates the DualShock 4/Xbox 360 controller rumble feeling
-        ///- More accurately executes game&apos;s intended rumble effects
-        ///- Rumble has more depth. Within the same power level there is a greater difference between min and max in-game rumble activation,
-        ///varying from real low up to the max strength of the defined power level
-        ///
-        ///Legacy Mode:
-        ///- Overral stronger, but lacks depth
-        ///- Has a &quot;sharper&quot; feeling
-        ///- The min and max activation in-game will be, respectively, only sl [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to Accurate Mode (recommended): - Better replicates the DualShock 4/Xbox 360 controller rumble feeling - More accurately executes game&apos;s intended rumble effects - Rumble has more depth. Within the same power level there is a greater difference between min and max in-game rumble activation, varying from real low up to the max strength of the defined power level  Legacy Mode: - Overral stronger, but lacks depth - Has a &quot;sharper&quot; feeling - The min and max activation in-game will be, respectively, only slightly be [rest of string was truncated].
         /// </summary>
         public static string DualSRumbleModes_Tip {
             get {
@@ -1111,13 +1096,7 @@ namespace DS4WinWPF.Translations {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to DualSense&apos;s native rumble Power Level rescaler.
-        ///
-        ///- When in Accurate Mode, rumble&apos;s [ min // max ] will be [ 1% /// Chosen Power Level ]
-        ///    - Example (62%): [ min = 1% /// max = 62% ]
-        ///
-        ///- When in Legacy Mode, rumble&apos;s [min /// max ] will be roughly [ Power Level - 12% /// Power Level + 12% ]
-        ///    - Example (62%): [ min = 50% /// max = 74% ].
+        ///   Looks up a localized string similar to DualSense&apos;s native rumble Power Level rescaler.  - When in Accurate Mode, rumble&apos;s [ min // max ] will be [ 1% /// Chosen Power Level ]     - Example (62%): [ min = 1% /// max = 62% ]  - When in Legacy Mode, rumble&apos;s [min /// max ] will be roughly [ Power Level - 12% /// Power Level + 12% ]     - Example (62%): [ min = 50% /// max = 74% ].
         /// </summary>
         public static string DualSRumblePowerLevel_Tip {
             get {
@@ -1252,8 +1231,7 @@ namespace DS4WinWPF.Translations {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Output lightbar and rumble data periodically to DS4 gamepad. Untick if the gamepad doesn&apos;t support data receiving.
-        ///Changes to this option takes effect at the gamepad connection time..
+        ///   Looks up a localized string similar to Output lightbar and rumble data periodically to DS4 gamepad. Untick if the gamepad doesn&apos;t support data receiving. Changes to this option takes effect at the gamepad connection time..
         /// </summary>
         public static string EnableOutputDataToDS4Tip {
             get {
@@ -2117,10 +2095,7 @@ namespace DS4WinWPF.Translations {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to DS4Windows version 3.3 will require the installation of the .NET 8 Desktop Runtime on your system  
-        ///[https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.0-windows-{0}-installer](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.0-windows-{0}-installer)  
-        ///
-        ///Please click OK to confirm that you have read the message. Press Cancel to be reminded again on the next application launch..
+        ///   Looks up a localized string similar to DS4Windows version 3.3 will require the installation of the .NET 8 Desktop Runtime on your system   [https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.0-windows-{0}-installer](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.0-windows-{0}-installer)    Please click OK to confirm that you have read the message. Press Cancel to be reminded again on the next application launch..
         /// </summary>
         public static string Net8NotInstalledWinNotice {
             get {
@@ -2858,8 +2833,7 @@ namespace DS4WinWPF.Translations {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to For those who prefer a portable program.
-        ///Note: this option does not work if in an admin folder w/o UAC.
+        ///   Looks up a localized string similar to For those who prefer a portable program. Note: this option does not work if in an admin folder w/o UAC.
         /// </summary>
         public static string SaveWhere_ProgramFolderDescText {
             get {
@@ -3318,9 +3292,7 @@ namespace DS4WinWPF.Translations {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to + = Clockwise. - = Counter-clockwise.
-        ///
-        ///The rotation setting is meant to help correct the orientation of an analog stick if your thumb is slightly shifted when moving an analog stick. For example, your thumb might be slightly shifted from center when the analog stick is moved fully north. My thumbs shift slightly to the right when moving an analog stick fully north due to the way my hands grip the DS4. The value used denotes the number of degrees used to adjust the final axis output value. Values allows ra [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to + = Clockwise. - = Counter-clockwise.  The rotation setting is meant to help correct the orientation of an analog stick if your thumb is slightly shifted when moving an analog stick. For example, your thumb might be slightly shifted from center when the analog stick is moved fully north. My thumbs shift slightly to the right when moving an analog stick fully north due to the way my hands grip the DS4. The value used denotes the number of degrees used to adjust the final axis output value. Values allows rang [rest of string was truncated].
         /// </summary>
         public static string StickRotationTooltip {
             get {
@@ -3725,11 +3697,7 @@ namespace DS4WinWPF.Translations {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Step 3: Connecting the DualShock 4 controller.
-        ///To setup wired/USB:
-        ///Simply plug a micro-USB into your PC and DualShock 4.
-        ///
-        ///To setup Bluetooth (optional): Hold the PS Button and Share for 3 seconds. The lightbar will begin to double flash..
+        ///   Looks up a localized string similar to Step 3: Connecting the DualShock 4 controller. To setup wired/USB: Simply plug a micro-USB into your PC and DualShock 4.  To setup Bluetooth (optional): Hold the PS Button and Share for 3 seconds. The lightbar will begin to double flash..
         /// </summary>
         public static string Welcome_Step3HelpText {
             get {

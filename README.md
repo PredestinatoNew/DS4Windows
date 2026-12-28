@@ -1,5 +1,13 @@
 # DS4Windows
 
+## Fork Author
+
+I'm PredestinatoNew, and this is a fork of Ryochan7's fork of DS4Windows. The original repository has been removed from GitHub, as its developer is no longer able to continue the project for serious personal reasons.
+
+I will only keep this fork up to date with new .NET versions and package updates. No new features are planned.
+
+## Original Introduction by Ryochan7
+
 Like those other DS4 tools, but sexier.
 
 DS4Windows is an extract anywhere program that allows you to get the best
@@ -9,7 +17,7 @@ DualSense, Switch Pro, and JoyCon controllers (**first party hardware only**).
 
 This project is a fork of the work of Jays2Kings.
 
-![DS4Windows Preview](https://raw.githubusercontent.com/Ryochan7/DS4Windows/jay/ds4winwpf_screen_20200412.png)
+![DS4Windows Preview](https://raw.githubusercontent.com/PredestinatoNew/DS4Windows/HEAD/ds4winwpf_screen_20200412.png)
 
 ## License
 
@@ -20,12 +28,12 @@ available in this source code from the COPYING file.
 
 ## Downloads
 
-- **[Main builds of DS4Windows](https://github.com/Ryochan7/DS4Windows/releases)**
+- **[Main builds of DS4Windows](https://github.com/PredestinatoNew/DS4Windows/releases)**
 
 ## Requirements
 
 - Windows 10 or newer (Thanks Microsoft)
-- Microsoft .NET 10.0 Desktop Runtime. [x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.0-windows-x64-installer) or [x86](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.0-windows-x86-installer)
+- Microsoft .NET 11.0 Desktop Runtime. [x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-11.0.0-windows-x64-installer) or [x86](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-11.0.0-windows-x86-installer)
 - Visual C++ 2015-2022 Redistributable. [x64](https://aka.ms/vs/17/release/vc_redist.x64.exe) or [x86](https://aka.ms/vs/17/release/vc_redist.x86.exe)
 - [ViGEmBus](https://vigem.org/) driver (DS4Windows will install it for you)
 - **Sony** DualShock 4 or other supported controller

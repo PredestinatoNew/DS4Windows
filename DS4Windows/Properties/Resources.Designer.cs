@@ -29,7 +29,7 @@ namespace DS4WinWPF.Properties {
         private static global::System.Globalization.CultureInfo resourceCulture;
         
         [global::System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1811:AvoidUncalledPrivateCode")]
-        internal Resources() {
+        public Resources() {
         }
         
         /// <summary>
@@ -412,41 +412,11 @@ namespace DS4WinWPF.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
-        /// </summary>
-        public static System.Drawing.Icon DS4 {
-            get {
-                object obj = ResourceManager.GetObject("DS4", resourceCulture);
-                return ((System.Drawing.Icon)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to DS4Windows Update Available!.
         /// </summary>
         public static string DS4Update {
             get {
                 return ResourceManager.GetString("DS4Update", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
-        /// </summary>
-        public static System.Drawing.Icon DS4W {
-            get {
-                object obj = ResourceManager.GetObject("DS4W", resourceCulture);
-                return ((System.Drawing.Icon)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
-        /// </summary>
-        public static System.Drawing.Icon DS4W___White {
-            get {
-                object obj = ResourceManager.GetObject("DS4W___White", resourceCulture);
-                return ((System.Drawing.Icon)(obj));
             }
         }
         
