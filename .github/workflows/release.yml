@@ -29,18 +29,34 @@ jobs:
         with:
           dotnet-version: 11.0.x
 
+      - name: Get version from tag
+        shell: pwsh
+        run: |
+          $version = $env:GITHUB_REF_NAME.TrimStart('v')
+          "VERSION=$version" >> $env:GITHUB_ENV
+
       - name: Publish
-        run: dotnet publish DS4Windows/DS4WinWPF.csproj --configuration Release --framework net11.0-windows --runtime ${{ matrix.rid }} --self-contained false --output artifacts/publish/${{ matrix.rid }} -p:Platform=${{ matrix.platform }}
+        run: >
+          dotnet publish DS4Windows/DS4WinWPF.csproj
+          --configuration Release
+          --framework net11.0-windows
+          --runtime ${{ matrix.rid }}
+          --self-contained false
+          --output artifacts/publish/${{ matrix.rid }}/DS4Windows
+          -p:Platform=${{ matrix.platform }}
+          -p:Version=${{ env.VERSION }}
+          -p:FileVersion=${{ env.VERSION }}
+          -p:IncludeSourceRevisionInInformationalVersion=false
 
       - name: Create archive
-        run: Compress-Archive -Path "artifacts/publish/${{ matrix.rid }}/*" -DestinationPath "artifacts/DS4Windows-${{ matrix.rid }}.zip"
         shell: pwsh
+        run: Compress-Archive -Path "artifacts/publish/${{ matrix.rid }}/DS4Windows" -DestinationPath "artifacts/DS4Windows_${{ env.VERSION }}_${{ matrix.platform }}.zip"
 
       - name: Upload archive
         uses: actions/upload-artifact@v4
         with:
           name: DS4Windows-${{ matrix.rid }}
-          path: artifacts/DS4Windows-${{ matrix.rid }}.zip
+          path: artifacts/DS4Windows_${{ env.VERSION }}_${{ matrix.platform }}.zip
           if-no-files-found: error
 
   release:
