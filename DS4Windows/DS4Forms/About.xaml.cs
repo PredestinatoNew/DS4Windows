@@ -41,12 +41,12 @@ namespace DS4WinWPF.DS4Forms
 
         private void SiteLink_Click(object sender, RoutedEventArgs e)
         {
-            Util.StartProcessHelper("https://ryochan7.github.io/ds4windows-site/");
+            Util.StartProcessHelper("https://predestinatonew.github.io/ds4windows/");
         }
 
         private void SourceLink_Click(object sender, RoutedEventArgs e)
         {
-            Util.StartProcessHelper("https://github.com/Ryochan7/DS4Windows");
+            Util.StartProcessHelper("https://github.com/PredestinatoNew/DS4Windows");
         }
 
         private void Jays2KingsLink_Click(object sender, RoutedEventArgs e)
