@@ -6,6 +6,8 @@ I'm PredestinatoNew, and this is a fork of Ryochan7's fork of DS4Windows. The or
 
 I will only keep this fork up to date with new .NET versions and package updates. No new features are planned.
 
+[Updated Changelog](https://docs.google.com/document/d/13AJEfCzENWZP8KHZlt2137E0jYSYaL_4U7Kofrn9LAU/edit?usp=drive_link)
+
 ## Original Introduction by Ryochan7
 
 Like those other DS4 tools, but sexier.
